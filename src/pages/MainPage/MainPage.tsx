@@ -37,6 +37,14 @@ export default function MainPage() {
       </Typography>
       <Typography variant="h4">Требования в тумане</Typography>
       <Typography variant="h6">Симулятор корпоративного абсурда</Typography>
+      <iframe
+        src="/agree.pdf"
+        title="Пользовательское соглашение"
+        className="agreement-frame"
+      />
+       <a href="/agree.pdf" target="_blank" rel="noopener noreferrer">
+        Открыть в полном размере
+      </a>
 
       <Typography variant="subtitle1">
         Броди по туману требований, задавай вопросы в пустоту и собирай бинго
