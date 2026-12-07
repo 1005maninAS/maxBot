@@ -33,7 +33,7 @@ export default function MainPage() {
   return (
     <Stack sx={{ alignItems: "center" }}>
       <Typography variant="subtitle1" sx={{ wordBreak: "break-all" }}>
-        {window.WebApp.initData}
+        ГДЕ PDF?
       </Typography>
       <Typography variant="h4">Требования в тумане</Typography>
       <Typography variant="h6">Симулятор корпоративного абсурда</Typography>
